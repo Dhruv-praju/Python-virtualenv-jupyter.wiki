@@ -15,6 +15,7 @@ Firt make sure that you are in home directory in the terminal to execute all com
 `$ python3 -m ipykernel install --user --name=new`\
 \
 `$ jupyter notebook`
+![image](https://github.com/user-attachments/assets/d425b12b-369d-48ff-81cb-54f401e3d9c4)
 
 4. Deactivate account\
 ```$ deactivate```
